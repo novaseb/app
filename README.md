@@ -1,3 +1,4 @@
+
 # Super App 
 C'est ma Méga Super App : MSA :) 
 Pour lancer connect.sh
@@ -8,3 +9,5 @@ cd app
 chmod +x connect.sh
 ./connect.sh
 ````
+# Auteur 
+Sébastien Denux, et oui c'est bien moi ! 
