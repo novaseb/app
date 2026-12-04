@@ -1,4 +1,4 @@
-# Supper App 
+# Super App 
 C'est ma Méga Super App : MSA :) 
 Pour lancer connect.sh
 
