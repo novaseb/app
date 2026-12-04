@@ -1,0 +1,10 @@
+# Supper App 
+C'est ma Méga Super App : MSA :) 
+Pour lancer connect.sh
+
+````bash
+git clone https://github.com/novaseb/app.git
+cd app
+chmod +x connect.sh
+./connect.sh
+````
